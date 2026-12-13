@@ -1,5 +1,12 @@
-# 💫 About Me:
-🔭 Building agentic AI systems on GPU-accelerated infrastructure with CUDA<br>👯 Open to collaborating on GPU computing, agentic AI, DevOps automation, and distributed systems<br>🤝 Seeking expertise in GPU optimization, CI/CD pipelines, Kubernetes, and scalable agent deployment<br>🌱 Deepening skills in CUDA, DevOps practices, containerization, and distributed architectures<br>💬 Ask me about GPU computing, Agentic AI, DevOps, and Distributed Systems<br>⚡ Fun fact: I like automating everything, from deployments to GPU workloads, and my avatar is Tux 🐧
+## 💫 About Me:
+
+- 🔭 Building GPU-accelerated and agentic AI systems with CUDA
+- 🔬 Recently built a stress test of qLDPC decoders under a KL-budgeted noise adversary: [qec-kl-adversary](https://github.com/amiteshsinghsps-star/qec-kl-adversary)
+- 👯 Open to research internships in quantum error correction, GPU computing, and ML systems
+- 🤝 Seeking expertise in GPU optimization, CI/CD pipelines, Kubernetes, and scalable agent deployment
+- 🌱 Deepening skills in CUDA, quantum error correction, and distributed architectures
+- 💬 Ask me about GPU computing, agentic AI, DevOps, and distributed systems
+- ⚡ Fun fact: I like automating everything, from deployments to GPU workloads, and my avatar is Tux 🐧
 
 
 # 💻 Tech Stack:
